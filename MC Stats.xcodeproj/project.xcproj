@@ -36,7 +36,7 @@
       "kind": "remote",
       "repository": "https://github.com/kean/Nuke",
       "version": {
-        "up-to-next-major-version": "13.2.0",
+        "up-to-next-major-version": "14.0.0",
       },
     }, {
       "kind": "remote",

@@ -13,7 +13,7 @@ struct PingStatView: View {
         VStack {
             Text(title)
                 .caption()
-                .foregroundStyle(.secondary)
+                .secondary()
 
             Text("\(value) ms")
                 .headline(.semibold)
