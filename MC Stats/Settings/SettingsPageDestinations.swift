@@ -1,3 +1,3 @@
 enum SettingsPageDestinations {
-    case GeneralSettings, FAQ, Shortcuts, Siri, WhatsNew
+    case GeneralSettings, FAQ, Shortcuts, Siri, WhatsNew, Debug
 }
