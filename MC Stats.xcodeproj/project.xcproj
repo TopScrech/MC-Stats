@@ -40,6 +40,12 @@
       },
     }, {
       "kind": "remote",
+      "repository": "https://github.com/TopScrech/SafariCover",
+      "version": {
+        "up-to-next-major-version": "1.0.0",
+      },
+    }, {
+      "kind": "remote",
       "repository": "https://github.com/TopScrech/ScrechKit",
       "version": {
         "up-to-next-major-version": "1.0.0",
@@ -122,6 +128,7 @@
             "Helpers/WatchHelper.swift",
             "InfoPlist.xcstrings",
             "Legend.icon",
+            "Settings/PrivacyPolicyButton.swift",
             "Supporter.icon",
           ],
         }, {
@@ -468,6 +475,10 @@
           "product-name": "NukeUI",
           "build-phase": { "build-phase": "frameworks" },
         }, {
+          "package": "SafariCover",
+          "product-name": "SafariCover",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
           "package": "ScrechKit",
           "product-name": "ScrechKit",
           "build-phase": { "build-phase": "frameworks" },
@@ -751,6 +762,10 @@
         }, {
           "package": "Nuke",
           "product-name": "NukeUI",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "SafariCover",
+          "product-name": "SafariCover",
           "build-phase": { "build-phase": "frameworks" },
         }, {
           "package": "ScrechKit",
