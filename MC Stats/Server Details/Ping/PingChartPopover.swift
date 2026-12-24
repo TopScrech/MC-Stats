@@ -11,7 +11,7 @@ struct PingChartPopover: View {
         VStack {
             Text(ping.date, format: .dateTime.hour().minute().second())
                 .caption()
-                .foregroundStyle(.secondary)
+                .secondary()
 
             Text("\(ping.ping) ms")
                 .title3(.bold)
