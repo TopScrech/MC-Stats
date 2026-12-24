@@ -29,7 +29,9 @@ struct AppSettingsDebug: View {
                 }
             }
         } header: {
+#if os(watchOS)
             Text("Debug")
+#endif
         } footer: {
 #if os(macOS)
             Text("Might require a restart")

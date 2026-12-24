@@ -136,10 +136,12 @@ struct AppContainer: View {
                     reloadData(forceRefresh: true)
                 }
                 .toolbar {
-                    ToolbarItem(placement: .confirmationAction) {
-                        Button("Done") {
+                    ToolbarItem(placement: .cancellationAction) {
+                        Button("Close", systemImage: "xmark") {
                             showSettings = false
                         }
+                        .labelStyle(.iconOnly)
+                        .tint(.red)
                     }
                 }
             }

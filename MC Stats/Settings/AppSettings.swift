@@ -102,12 +102,17 @@ struct AppSettings: View {
                 PrivacyPolicyButton()
             }
 #endif
-            AppSettingsDebug {
-                reloadServers()
-            }
         }
         .navigationTitle("Settings")
         .scrollIndicators(.never)
+        .toolbar {
+            ToolbarItem(placement: .primaryAction) {
+                NavigationLink(value: SettingsPageDestinations.Debug) {
+                    Label("Debug", systemImage: "hammer.fill")
+                }
+                .labelStyle(.iconOnly)
+            }
+        }
         .navigationDestination(for: SettingsPageDestinations.self) {
             switch $0 {
             case .GeneralSettings: AppSettingsGeneral()
@@ -115,6 +120,11 @@ struct AppSettings: View {
             case .Shortcuts:       ShortcutsGuide()
             case .Siri:            SiriGuide()
             case .WhatsNew:        ReleaseNotes(showDismissButton: false)
+            case .Debug:
+                List {
+                    AppSettingsDebug(reloadServers: reloadServers)
+                }
+                .navigationTitle("Debug")
             }
         }
     }
