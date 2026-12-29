@@ -838,6 +838,7 @@
           "@executable_path/../../Frameworks",
         ],
         "PRODUCT_BUNDLE_IDENTIFIER": "dev.topscrech.MC-Stats.Intents",
+        "PRODUCT_MODULE_NAME": "MCStatsIntents",
         "PRODUCT_NAME": "$(TARGET_NAME)",
         "SDKROOT": "iphoneos",
         "SKIP_INSTALL": "YES",
